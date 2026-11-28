@@ -32,4 +32,4 @@ Only step 4 shows that the change does what was asked. When the project has no c
 
 ## Clean up
 
-Remove the temporary files, test data, caches and build output the checks produced. `git status --short --ignored` shows ignored files that a plain `git status` hides, such as test runner, linter and type checker caches. Keep installed dependencies, and stop every process you started, such as a development server.
+Remove the temporary files, test data, caches and build output the checks produced. `git status --short --ignored` shows ignored files that a plain `git status` hides, such as test runner, linter and type checker caches. Delete what your own commands created in this session, caches such as `__pycache__` included. Keep an ignored file that is older than your first command, such as a generated version file or an installed package, since it belongs to the environment and the project stops working without it. Compare modification times when you are unsure. Keep installed dependencies, and stop every process you started, such as a development server.
